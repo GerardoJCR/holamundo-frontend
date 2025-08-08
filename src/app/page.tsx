@@ -20,9 +20,7 @@ export default function Home() {
             </code>
             .
           </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
+          <li className="tracking-[-.01em]">Hola mundo</li>
         </ol>
 
         <div className="flex gap-4 items-center flex-col sm:flex-row">
@@ -47,7 +45,7 @@ export default function Home() {
             target="_blank"
             rel="noopener noreferrer"
           >
-            Read our docs
+            Hola
           </a>
         </div>
       </main>
